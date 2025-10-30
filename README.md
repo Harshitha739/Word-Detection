@@ -165,9 +165,4 @@ See [notes.md](./notes.md) for detailed design choices and trade-off analysis.
 
 This project is part of a technical assessment. See DECLARATION.md.
 
-## 🤝 Contributing
 
-This is an assessment project. For the Lovable platform:
-- Visit [Lovable](https://lovable.dev/projects/df578108-fad5-4cdd-95d3-d5f9c257c2ec)
-- Make changes via prompts
-- Changes auto-commit to repo
